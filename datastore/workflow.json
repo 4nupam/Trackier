@@ -1,0 +1,63 @@
+{
+  "eyebrow": "END-TO-END ARCHITECTURE",
+  "heading": "From Campaign Launch to Verified Payout in One Continuous Flow.",
+  "description": "See how Trackier connects advertisers, campaigns, and partners through low-latency tracking, conversion validation, live analytics, and automated invoicing.",
+  "stages": [
+    {
+      "id": "advertisers",
+      "step": "01",
+      "label": "Advertisers",
+      "icon": "building-2",
+      "summary": "Brands, fintechs, e-commerce leaders, and agencies configure advertiser accounts, conversion goals, and budget caps.",
+      "technicalTag": "advertiser.onboard()"
+    },
+    {
+      "id": "campaigns",
+      "step": "02",
+      "label": "Campaigns",
+      "icon": "megaphone",
+      "summary": "Launch CPA, CPL, CPI, or RevShare offers via Campaign Wizards with geo, device, and traffic-channel targeting.",
+      "technicalTag": "campaign.rules.apply()"
+    },
+    {
+      "id": "partners",
+      "step": "03",
+      "label": "Partners",
+      "icon": "users",
+      "summary": "Affiliates, creators, comparison sites, and media networks receive smart links, deep links, or unique coupon codes.",
+      "technicalTag": "partner.smartlink.issue()"
+    },
+    {
+      "id": "tracking",
+      "step": "04",
+      "label": "Tracking",
+      "icon": "crosshair",
+      "summary": "Multi-device click, impression, and coupon tracking captures touchpoints while AI fraud filters screen invalid traffic.",
+      "technicalTag": "s2s.click.verify()"
+    },
+    {
+      "id": "conversions",
+      "step": "05",
+      "label": "Conversions",
+      "icon": "check-circle-2",
+      "summary": "Server-to-server postbacks and pixel events attribute approved conversions across web and mobile journeys.",
+      "technicalTag": "postback.attribute()"
+    },
+    {
+      "id": "analytics",
+      "step": "06",
+      "label": "Analytics",
+      "icon": "line-chart",
+      "summary": "Real-time dashboards, cohort reports, and Trackier MCP surface campaign ROI, partner quality, and margin health.",
+      "technicalTag": "analytics.cohort.query()"
+    },
+    {
+      "id": "payouts",
+      "step": "07",
+      "label": "Payouts",
+      "icon": "landmark",
+      "summary": "Automated invoicing calculates tiered partner commissions, reconciles adjustments, and triggers compliant payouts.",
+      "technicalTag": "invoice.settle()"
+    }
+  ]
+}

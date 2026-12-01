@@ -1,0 +1,53 @@
+{
+  "name": "Trackier",
+  "legalEntity": "CloudStuff Technology Pvt Ltd",
+  "copyrightYear": 2025,
+  "foundedYear": 2016,
+  "tagline": "Partner Marketing Platform for Performance-Driven Growth",
+  "description": "Trackier empowers brands, agencies, and affiliate networks worldwide to manage partnerships, attribute conversions accurately, automate payouts, and prevent ad fraud in real time.",
+  "websiteUrl": "https://trackier.com/",
+  "supportEmail": "Support@trackier.com",
+  "offices": [
+    {
+      "region": "India (Branch Office)",
+      "address": "9th Floor, Add India Tower, Sector 125, Noida, Uttar Pradesh 201303, India"
+    },
+    {
+      "region": "United States",
+      "address": "8 The Green Ste 6848, Dover, Delaware 19901, USA"
+    }
+  ],
+  "certifications": [
+    "ISO 27001:2013",
+    "BS 10012:2017",
+    "GDPR Compliant",
+    "CCPA Aligned"
+  ],
+  "socialLinks": [
+    {
+      "platform": "LinkedIn",
+      "href": "https://www.linkedin.com/company/trackier/?originalSubdomain=in",
+      "icon": "linkedin"
+    },
+    {
+      "platform": "X",
+      "href": "https://twitter.com/trackierhq",
+      "icon": "twitter"
+    },
+    {
+      "platform": "YouTube",
+      "href": "https://www.youtube.com/@wearetrackier",
+      "icon": "youtube"
+    },
+    {
+      "platform": "Facebook",
+      "href": "https://www.facebook.com/trackier",
+      "icon": "facebook"
+    },
+    {
+      "platform": "Instagram",
+      "href": "https://www.instagram.com/trackierhq/",
+      "icon": "instagram"
+    }
+  ]
+}

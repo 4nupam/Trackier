@@ -1,0 +1,137 @@
+{
+  "eyebrow": "ESSENTIAL PLATFORM SUITE",
+  "heading": "Everything You Need to Scale Partnerships.",
+  "description": "Manage, analyze, automate, and protect every affiliate and partner marketing program from one unified enterprise operating console.",
+  "items": [
+    {
+      "id": "campaign-management",
+      "title": "Campaign Management",
+      "shortLabel": "Campaigns",
+      "icon": "layers",
+      "summary": "Effortlessly launch, manage, and optimize partner campaigns in a centralized platform with pre-built templates, bulk status updates, and CSV-powered bulk targeting.",
+      "capabilities": [
+        {
+          "title": "Campaign Wizards",
+          "description": "Streamline campaign setup with guided wizards and reusable templates."
+        },
+        {
+          "title": "Allowed Traffic Channels",
+          "description": "Control traffic sources across partners to protect brand standards and spend."
+        },
+        {
+          "title": "Bulk Targeting",
+          "description": "Apply geo, device, and rule updates across multiple campaigns via CSV uploads."
+        }
+      ],
+      "previewMetric": {
+        "label": "Active Offer Rules",
+        "value": "Bulk CSV Sync",
+        "status": "Multi-channel Ready"
+      }
+    },
+    {
+      "id": "marketing-analytics",
+      "title": "Marketing Analytics",
+      "shortLabel": "Analytics",
+      "icon": "bar-chart-3",
+      "summary": "Unlock real-time insights to assess partner performance, evaluate traffic quality, define custom KPIs, and uncover trends across cohorts and global goals.",
+      "capabilities": [
+        {
+          "title": "Real-Time Tracking",
+          "description": "Build tailored dashboards segmented by customer cohort, location, and device."
+        },
+        {
+          "title": "Flexible Reporting",
+          "description": "Run cohort analysis, global goal tracking, and CAP monitoring on demand."
+        },
+        {
+          "title": "QR & Coupon Code Tracking",
+          "description": "Generate unique coupon codes and smart-link QR codes for secure attribution."
+        }
+      ],
+      "previewMetric": {
+        "label": "Attribution Engine",
+        "value": "Real-Time S2S",
+        "status": "Cohort & CAP Views"
+      }
+    },
+    {
+      "id": "automated-payouts",
+      "title": "Automated Payouts",
+      "shortLabel": "Payouts",
+      "icon": "wallet",
+      "summary": "Streamline partner invoicing with automated billing cycles, custom payout models, Cost ETL diagnostics, and delegated payment provider integrations.",
+      "capabilities": [
+        {
+          "title": "Cost ETL",
+          "description": "Identify touchpoints that drain resources and tune payout economics."
+        },
+        {
+          "title": "Scaling Payouts",
+          "description": "Incentivize top-performing publishers with tiered and dynamic payout models."
+        },
+        {
+          "title": "Delegated Payment Processing",
+          "description": "Ensure tax compliance, minimize delays, and automate multi-partner settlements."
+        }
+      ],
+      "previewMetric": {
+        "label": "Invoicing Engine",
+        "value": "Automated Cycles",
+        "status": "Tax & Ledger Sync"
+      }
+    },
+    {
+      "id": "marketing-automation",
+      "title": "Marketing Automation",
+      "shortLabel": "Automation",
+      "icon": "workflow",
+      "summary": "Connect your marketing stack with intelligent link routing, scheduled workflows, and automated link diagnostics that eliminate manual operational friction.",
+      "capabilities": [
+        {
+          "title": "Automated Workflows",
+          "description": "Configure rule-based workflows and scheduled actions for hands-free execution."
+        },
+        {
+          "title": "Smart Links & Deep Links",
+          "description": "Route users dynamically to relevant offers and in-app destinations."
+        },
+        {
+          "title": "Offer Checker & Link Test Tools",
+          "description": "Validate offer redirects and tracking links before traffic scales."
+        }
+      ],
+      "previewMetric": {
+        "label": "Smart Routing",
+        "value": "700+ Connectors",
+        "status": "Deep Link Verified"
+      }
+    },
+    {
+      "id": "fraud-detection",
+      "title": "Fraud Detection",
+      "shortLabel": "Fraud Shield",
+      "icon": "shield-check",
+      "summary": "Protect budgets end-to-end with AI-powered click-level fraud algorithms that proactively filter invalid traffic, bot clicks, and geo-fraud in real time.",
+      "capabilities": [
+        {
+          "title": "Protect Your Budget",
+          "description": "Detect and filter invalid clicks, bot traffic, and suspicious sources instantly."
+        },
+        {
+          "title": "Validate Your Traffic",
+          "description": "Enforce granular fraud rules customized per campaign and publisher."
+        },
+        {
+          "title": "Industry-Leading Protection",
+          "description": "Click-level fraud reporting trusted by global brands and financial leaders."
+        }
+      ],
+      "previewMetric": {
+        "label": "Click-Level Guard",
+        "value": "AI Rule Engine",
+        "status": "Bot & Geo Filtering"
+      }
+    }
+  ]
+}

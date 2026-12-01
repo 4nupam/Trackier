@@ -1,0 +1,64 @@
+{
+  "eyebrow": "TRACKIER MCP · MODEL CONTEXT PROTOCOL",
+  "heading": "Your Campaign Data. Now Conversational.",
+  "description": "Trackier MCP connects AI assistants like Claude, ChatGPT, and Gemini directly to your live Trackier panel using the open Model Context Protocol. Ask plain-English questions about clicks, conversions, caps, or payouts—no CSV exports or manual spreadsheets required.",
+  "learnMoreHref": "https://trackier.com/trackier-mcp/",
+  "learnMoreLabel": "Discover Trackier MCP",
+  "clients": [
+    { "name": "Claude", "badge": "Anthropic MCP Client" },
+    { "name": "ChatGPT", "badge": "OpenAI MCP Compatible" },
+    { "name": "Gemini", "badge": "Google AI Assistant" }
+  ],
+  "pillars": [
+    {
+      "title": "Read-First by Design",
+      "description": "Reporting queries read live panel data safely; write actions like create_campaign only run on explicit instruction."
+    },
+    {
+      "title": "Answers in Seconds, Not Exports",
+      "description": "Skip filter-export-pivot routines and pull campaign profitability, caps, and publisher metrics straight in chat."
+    },
+    {
+      "title": "No Extra Subscription",
+      "description": "Included for Trackier accounts with API access and any MCP-compatible AI assistant."
+    }
+  ],
+  "samplePrompts": [
+    {
+      "id": "reporting",
+      "category": "Reporting & Profit",
+      "prompt": "Compare payout, revenue and profit across all advertisers for last month.",
+      "toolCall": "trackier_mcp.get_advertiser_performance",
+      "assistantSummary": "Live panel query completed across 14 active advertisers. Top net margin contributor: Fintech Q4 Acquisition (+24.6% margin), followed by E-Commerce Seasonal Desk.",
+      "rows": [
+        { "entity": "Fintech Q4 Acquisition", "clicks": "384,120", "conversions": "14,280", "profit": "$64,920" },
+        { "entity": "E-Commerce Seasonal", "clicks": "512,400", "conversions": "19,410", "profit": "$51,380" },
+        { "entity": "SaaS Annual Trial", "clicks": "129,850", "conversions": "4,890", "profit": "$38,410" }
+      ]
+    },
+    {
+      "id": "health",
+      "category": "Campaign Health & Caps",
+      "prompt": "What caps are set on Campaign #402, and how close are we to hitting them?",
+      "toolCall": "trackier_mcp.inspect_campaign_caps",
+      "assistantSummary": "Campaign #402 has a daily conversion cap of 1,500 approved actions and monthly budget cap of $75,000. Current daily utilization stands at 82% with Geo: IN/US active.",
+      "rows": [
+        { "entity": "Daily Conversion Cap", "clicks": "1,230 / 1,500", "conversions": "82% used", "profit": "Healthy" },
+        { "entity": "Monthly Payout Cap", "clicks": "$54,120 / $75,000", "conversions": "72% used", "profit": "On Track" },
+        { "entity": "Allowed Traffic", "clicks": "Content, Email, Search", "conversions": "Incent Blocked", "profit": "Verified" }
+      ]
+    },
+    {
+      "id": "publishers",
+      "category": "Publishers & Partners",
+      "prompt": "Which publishers drove the most approved conversions last week?",
+      "toolCall": "trackier_mcp.list_top_publishers",
+      "assistantSummary": "Retrieved top 3 publishers ranked by approved conversions over the last 7 days with fraud-check pass rates attached.",
+      "rows": [
+        { "entity": "Pub #1084 · EditorialHub", "clicks": "92,410", "conversions": "4,190", "profit": "99.4% clean" },
+        { "entity": "Pub #1142 · DealPulse", "clicks": "118,900", "conversions": "3,840", "profit": "98.9% clean" },
+        { "entity": "Pub #1209 · FinAdvisory", "clicks": "44,200", "conversions": "2,715", "profit": "99.7% clean" }
+      ]
+    }
+  ]
+}

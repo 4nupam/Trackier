@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "./animations.css";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-primary: #2563EB;
+  --color-brand-navy: #142D59;
+  --color-brand-sky: #60A5FA;
+  --color-brand-light: #DBEAFE;
+  --color-brand-ink: #0F172A;
+  --color-brand-muted: #475569;
+  --color-brand-surface: #F8FAFC;
+  --color-brand-teal: #14B8A6;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-brand-ink);
+    background-color: #ffffff;
+    scroll-padding-top: 5.5rem;
+    text-rendering: optimizeLegibility;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.offscreen-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100%;
+  z-index: 100;
+  border-radius: 0.5rem;
+  background-color: #142d59;
+  color: #ffffff;
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media (forced-colors: active) {
+  .enterprise-card,
+  .enterprise-pill {
+    border: 1px solid CanvasText;
+  }
+}

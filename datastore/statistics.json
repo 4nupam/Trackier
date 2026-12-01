@@ -1,0 +1,39 @@
+{
+  "companyStats": [
+    {
+      "value": "2,000+",
+      "label": "Global Companies",
+      "detail": "Brands, agencies, and networks running on Trackier"
+    },
+    {
+      "value": "20+",
+      "label": "Countries",
+      "detail": "Cross-continent attribution and partner operations"
+    },
+    {
+      "value": "700+",
+      "label": "Integrations",
+      "detail": "Media networks, traffic sources, and partner tools"
+    }
+  ],
+  "reviewRatings": [
+    {
+      "platform": "G2",
+      "score": "4.7",
+      "scale": "5",
+      "badge": "Verified User Rating"
+    },
+    {
+      "platform": "Capterra",
+      "score": "4.3",
+      "scale": "5",
+      "badge": "Software Reviews"
+    },
+    {
+      "platform": "TrustRadius",
+      "score": "8",
+      "scale": "10",
+      "badge": "B2B Buyer Score"
+    }
+  ]
+}

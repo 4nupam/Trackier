@@ -1,0 +1,55 @@
+{
+  "eyebrow": "CUSTOMER SUCCESS",
+  "heading": "Verified Impact Across Global Brands & Ad Networks.",
+  "description": "Hear directly from marketing leaders, affiliate heads, and operations teams scaling performance on Trackier.",
+  "items": [
+    {
+      "id": "exness",
+      "quote": "Trackier enabled Exness to streamline affiliate tracking across traffic sources with flexible macros, seamless integration, and improved partner support.",
+      "author": "Yana Ivanova",
+      "role": "Affiliate Marketing Lead",
+      "company": "Exness",
+      "industry": "Fintech & Trading"
+    },
+    {
+      "id": "wakefit",
+      "quote": "Tracking user-journey became a breeze for Wakefit ever since they started using Trackier. Trackier’s multiple pixel options allowed them to choose the right one for different campaigns.",
+      "author": "Pradeep Sadu",
+      "role": "Head of Growth",
+      "company": "Wakefit",
+      "industry": "D2C & Retail"
+    },
+    {
+      "id": "grabon",
+      "quote": "The best part is that Trackier’s single platform meets every GrabOn need from maintaining campaign-related documentation, including purchase, request, and insertion orders, to memorandums of understanding.",
+      "author": "Sahil Singhani",
+      "role": "VP Affiliate Marketing",
+      "company": "GrabOn",
+      "industry": "Affiliate & Coupons"
+    },
+    {
+      "id": "xapads",
+      "quote": "The only constant about our industry is that it changes every day, and that brings new challenges with new days. You expect your tech stack to be ready for changes demanded in every day’s operations, and here Trackier never fails to amaze.",
+      "author": "Rohit Arora",
+      "role": "VP – Mobile",
+      "company": "Xapads Media",
+      "industry": "Ad Network"
+    },
+    {
+      "id": "cuelinks",
+      "quote": "I am very much satisfied. The CSM goes above and beyond. We work with many other networks that use Trackier, and the support we receive is exceptional. I would give Trackier a 10 on 10.",
+      "author": "Rachit Chugh",
+      "role": "Senior Operations Manager",
+      "company": "Cuelinks",
+      "industry": "Affiliate Network"
+    },
+    {
+      "id": "jiocoupons",
+      "quote": "I would rate Trackier a solid 10. The primary reasons for my strong recommendation include its robust features, excellent support from the team, and the measurable impact it has had on our marketing efforts.",
+      "author": "Vijay Tiwari",
+      "role": "Business Head",
+      "company": "JioCoupons",
+      "industry": "Digital Commerce"
+    }
+  ]
+}

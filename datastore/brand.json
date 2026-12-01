@@ -1,0 +1,19 @@
+{
+  "colors": {
+    "primaryBlue": "#2563EB",
+    "deepNavy": "#142D59",
+    "skyBlue": "#60A5FA",
+    "lightBlue": "#DBEAFE",
+    "darkText": "#0F172A",
+    "mutedText": "#475569",
+    "background": "#F8FAFC",
+    "accentTeal": "#14B8A6",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "headingFont": "Plus Jakarta Sans",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono"
+  },
+  "logoAlt": "Trackier Partner Marketing Platform"
+}

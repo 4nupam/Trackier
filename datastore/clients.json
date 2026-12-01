@@ -1,0 +1,18 @@
+{
+  "eyebrow": "TRUSTED GLOBALLY",
+  "heading": "Trusted by 2,000+ High-Growth Brands, Networks & Agencies Across 20+ Countries",
+  "brands": [
+    { "id": "exness", "name": "Exness", "category": "Fintech & Trading" },
+    { "id": "pepperfry", "name": "Pepperfry", "category": "E-Commerce" },
+    { "id": "wakefit", "name": "Wakefit", "category": "D2C & Retail" },
+    { "id": "olx", "name": "OLX", "category": "Marketplace" },
+    { "id": "xapads", "name": "Xapads Media", "category": "Ad Network" },
+    { "id": "grabon", "name": "GrabOn", "category": "Affiliate & Coupons" },
+    { "id": "zee-media", "name": "Zee Media", "category": "Media & Publishing" },
+    { "id": "starzplay", "name": "Starzplay", "category": "Streaming Media" },
+    { "id": "cuelinks", "name": "Cuelinks", "category": "Affiliate Network" },
+    { "id": "jiocoupons", "name": "JioCoupons", "category": "Digital Commerce" },
+    { "id": "renee", "name": "Renee Cosmetics", "category": "Beauty & D2C" },
+    { "id": "unstop", "name": "Unstop", "category": "EdTech & Talent" }
+  ]
+}

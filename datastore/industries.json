@@ -1,0 +1,55 @@
+{
+  "eyebrow": "BUILT FOR YOUR VERTICAL",
+  "heading": "Endless Opportunities to Scale, Manage & Optimize Performance Marketing.",
+  "description": "Purpose-built attribution, compliance, and partner workflows tailored to six high-velocity digital industries.",
+  "items": [
+    {
+      "id": "ecommerce",
+      "name": "E-Commerce",
+      "icon": "shopping-bag",
+      "description": "Expand your affiliate reach and efficiency with 700+ seamless integrations across media networks, coupon partners, and traffic platforms.",
+      "highlight": "700+ Ecosystem Integrations",
+      "href": "https://trackier.com/ecommerce-affiliate-marketing-software/"
+    },
+    {
+      "id": "fintech",
+      "name": "Fintech",
+      "icon": "trending-up",
+      "description": "Secure acquisition campaigns from fraud—identify channels, publishers, and geos with click-level fraud reports to optimize user quality.",
+      "highlight": "Click-Level Fraud Reports",
+      "href": "https://trackier.com/fintech-affiliate-marketing-software/"
+    },
+    {
+      "id": "banking",
+      "name": "Banking",
+      "icon": "landmark",
+      "description": "Customize real-time dashboards around priority KPIs and promote financial products to audiences delivering the highest conversion rates.",
+      "highlight": "ISO 27001 & BS 10012 Certified",
+      "href": "https://trackier.com/bank-affiliate-marketing-software/"
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "icon": "plane",
+      "description": "Increase bookings with rapid campaign creation, fraud prevention, automated partner payouts, and trackable coupon codes.",
+      "highlight": "Coupon & Booking Attribution",
+      "href": "https://trackier.com/travel-affiliate-management-software/"
+    },
+    {
+      "id": "media-advertising",
+      "name": "Media & Advertising",
+      "icon": "radio",
+      "description": "Create and manage multi-advertiser campaigns while onboarding affiliates, partners, and publishers seamlessly on one white-label stack.",
+      "highlight": "Turnkey Network Infrastructure",
+      "href": "https://trackier.com/media-and-networks/"
+    },
+    {
+      "id": "saas",
+      "name": "SaaS",
+      "icon": "cloud",
+      "description": "Streamline subscription acquisition with multi-step event tracking, flexible recurring commission rules, and granular partner reporting.",
+      "highlight": "Subscription & Recurring Tiers",
+      "href": "https://trackier.com/saas-affiliate-management-software/"
+    }
+  ]
+}

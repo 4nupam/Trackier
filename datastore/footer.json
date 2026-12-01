@@ -1,0 +1,53 @@
+{
+  "columns": [
+    {
+      "title": "Platform",
+      "links": [
+        { "label": "Campaign Management", "href": "https://trackier.com/campaign-management/" },
+        { "label": "Marketing Analytics", "href": "https://trackier.com/marketing-analytics/" },
+        { "label": "Automated Invoicing", "href": "https://trackier.com/automated-invoicing" },
+        { "label": "Marketing Automation", "href": "https://trackier.com/marketing-automation" },
+        { "label": "Fraud Prevention", "href": "https://trackier.com/fraud-prevention/" },
+        { "label": "Trackier MCP", "href": "https://trackier.com/trackier-mcp/" }
+      ]
+    },
+    {
+      "title": "Solutions",
+      "links": [
+        { "label": "E-Commerce", "href": "https://trackier.com/ecommerce-affiliate-marketing-software/" },
+        { "label": "Fintech", "href": "https://trackier.com/fintech-affiliate-marketing-software/" },
+        { "label": "Banking", "href": "https://trackier.com/bank-affiliate-marketing-software/" },
+        { "label": "Travel", "href": "https://trackier.com/travel-affiliate-management-software/" },
+        { "label": "Media & Networks", "href": "https://trackier.com/media-and-networks/" },
+        { "label": "SaaS", "href": "https://trackier.com/saas-affiliate-management-software/" }
+      ]
+    },
+    {
+      "title": "Why Trackier",
+      "links": [
+        { "label": "Who We Are", "href": "https://trackier.com/about-us" },
+        { "label": "Careers", "href": "https://trackier.com/career/" },
+        { "label": "Newsroom", "href": "https://trackier.com/newsroom/" },
+        { "label": "Contact Us", "href": "https://trackier.com/contact-us/" },
+        { "label": "Compare Us", "href": "https://trackier.com/compare-us/" },
+        { "label": "Security & Compliance", "href": "https://trackier.com/trackier-security-compliance-protection-you-trust" }
+      ]
+    },
+    {
+      "title": "Resources",
+      "links": [
+        { "label": "Blog", "href": "https://trackier.com/blog/" },
+        { "label": "Case Studies", "href": "https://trackier.com/case-studies/" },
+        { "label": "Knowledge Base", "href": "https://help.trackier.com/en/" },
+        { "label": "Publisher API Doc", "href": "https://api-docs.trackier.io/docs/perf-pub-api-docs/7d7214a70a6ba-trackier-publisher-api-docs" },
+        { "label": "Network API Doc", "href": "https://api-docs.trackier.io/docs/perf-admin-api-docs/943fa3601232f-trackier-admin-api-docs" },
+        { "label": "Trackier Academy", "href": "https://academyv2.trackier.com/" }
+      ]
+    }
+  ],
+  "legalLinks": [
+    { "label": "Billing Policy", "href": "https://trackier.com/billing-policy/" },
+    { "label": "Terms of Service", "href": "https://trackier.com/terms-of-service" },
+    { "label": "Privacy Policy", "href": "https://trackier.com/privacy-policy" }
+  ]
+}

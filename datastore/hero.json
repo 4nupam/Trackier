@@ -1,0 +1,77 @@
+{
+  "eyebrow": "PARTNER MARKETING PLATFORM",
+  "heading": "Turn Every Partnership Into Measurable Growth.",
+  "description": "One powerful platform to track performance, manage partnerships, automate payouts, and optimize every marketing campaign.",
+  "primaryCta": {
+    "label": "Book a Demo",
+    "href": "#demo"
+  },
+  "secondaryCta": {
+    "label": "Explore Platform",
+    "href": "#platform"
+  },
+  "highlights": [
+    "Real-Time Attribution",
+    "AI Fraud Prevention",
+    "700+ Integrations"
+  ],
+  "dashboardPreview": {
+    "workspaceName": "Enterprise Partner Console",
+    "statusLabel": "Live Postback Stream",
+    "timeframes": [
+      {
+        "id": "7d",
+        "label": "7D",
+        "kpis": [
+          { "label": "Tracked Clicks", "value": "412.8K", "delta": "+14.2%", "trend": "up" },
+          { "label": "Approved Conversions", "value": "18,940", "delta": "+19.6%", "trend": "up" },
+          { "label": "Attributed Revenue", "value": "$384.2K", "delta": "+22.1%", "trend": "up" },
+          { "label": "Fraud Blocked", "value": "1,420", "delta": "99.2% clean", "trend": "shield" }
+        ],
+        "chartPoints": [42, 54, 48, 65, 72, 68, 86],
+        "chartLabels": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+      },
+      {
+        "id": "30d",
+        "label": "30D",
+        "kpis": [
+          { "label": "Tracked Clicks", "value": "1.84M", "delta": "+18.4%", "trend": "up" },
+          { "label": "Approved Conversions", "value": "82,410", "delta": "+24.8%", "trend": "up" },
+          { "label": "Attributed Revenue", "value": "$1.62M", "delta": "+27.5%", "trend": "up" },
+          { "label": "Fraud Blocked", "value": "6,890", "delta": "99.4% clean", "trend": "shield" }
+        ],
+        "chartPoints": [38, 49, 55, 61, 74, 81, 92],
+        "chartLabels": ["W1", "W2", "W3", "W4", "W5", "W6", "Now"]
+      },
+      {
+        "id": "90d",
+        "label": "90D",
+        "kpis": [
+          { "label": "Tracked Clicks", "value": "5.42M", "delta": "+21.9%", "trend": "up" },
+          { "label": "Approved Conversions", "value": "246.3K", "delta": "+29.1%", "trend": "up" },
+          { "label": "Attributed Revenue", "value": "$4.91M", "delta": "+31.4%", "trend": "up" },
+          { "label": "Fraud Blocked", "value": "19,340", "delta": "99.5% clean", "trend": "shield" }
+        ],
+        "chartPoints": [31, 44, 52, 66, 73, 84, 96],
+        "chartLabels": ["M1", "M1+", "M2", "M2+", "M3", "M3+", "QTD"]
+      }
+    ],
+    "topPartners": [
+      { "name": "Commerce Content Desk", "channel": "Content & Editorial", "cvr": "4.8%", "payout": "$42,150" },
+      { "name": "FinCompare Network", "channel": "Comparison", "cvr": "6.2%", "payout": "$38,900" },
+      { "name": "Mobile Growth Syndicate", "channel": "In-App Media", "cvr": "3.9%", "payout": "$29,400" }
+    ],
+    "floatingBadges": {
+      "payoutStatus": {
+        "title": "Automated Invoicing",
+        "subtitle": "Batch payout cycle verified",
+        "metric": "Zero discrepancies"
+      },
+      "fraudShield": {
+        "title": "Click-Level Shield",
+        "subtitle": "Geo & bot rules enforced",
+        "metric": "Real-time filter"
+      }
+    }
+  }
+}

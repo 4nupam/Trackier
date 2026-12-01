@@ -1,0 +1,52 @@
+{
+  "eyebrow": "WHY TRACKIER",
+  "heading": "Clarity, Control and Confidence in Every Campaign.",
+  "description": "Built for enterprise reliability and operational speed, Trackier replaces fragmented spreadsheets and legacy tracking tools with transparent attribution.",
+  "items": [
+    {
+      "id": "accurate-attribution",
+      "title": "Accurate Attribution",
+      "icon": "target",
+      "description": "Track cross-device user journeys, S2S postbacks, deep links, and coupon codes to credit every converting partner accurately."
+    },
+    {
+      "id": "real-time-reporting",
+      "title": "Real-Time Reporting",
+      "icon": "activity",
+      "description": "Monitor clicks, conversions, CAP limits, and revenue margins live with customizable cohorts and multi-dimensional filters."
+    },
+    {
+      "id": "flexible-commissions",
+      "title": "Flexible Commission Management",
+      "icon": "sliders-horizontal",
+      "description": "Configure CPA, CPL, CPI, RevShare, hybrid, and tiered scaling payout models alongside automated invoicing workflows."
+    },
+    {
+      "id": "advanced-fraud-prevention",
+      "title": "Advanced Fraud Prevention",
+      "icon": "shield-alert",
+      "description": "Intercept bot traffic, click injection, and geo anomalies automatically with customizable AI-driven validation rules."
+    },
+    {
+      "id": "marketing-integrations",
+      "title": "Marketing Integrations",
+      "icon": "plug-zap",
+      "description": "Connect seamlessly with 700+ media networks, Google Tag Manager, payment gateways, CRM systems, and developer APIs."
+    },
+    {
+      "id": "data-driven-decisions",
+      "title": "Data-Driven Decisions",
+      "icon": "sparkles",
+      "description": "Identify resource-draining touchpoints with Cost ETL and query live campaign performance conversationally via Trackier MCP."
+    }
+  ],
+  "complianceBanner": {
+    "title": "Enterprise Security & Data Governance",
+    "badges": [
+      "ISO 27001:2013 Certified",
+      "BS 10012:2017 Certified",
+      "GDPR & CCPA Compliant"
+    ],
+    "href": "https://trackier.com/trackier-security-compliance-protection-you-trust"
+  }
+}

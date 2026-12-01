@@ -1,0 +1,18 @@
+{
+  "eyebrow": "GET STARTED WITH TRACKIER",
+  "heading": "Ready to Make Every Marketing Dollar Count?",
+  "description": "Take control of your marketing partnerships and build a smarter growth strategy with Trackier.",
+  "primaryCta": {
+    "label": "Book Your Demo",
+    "href": "#demo"
+  },
+  "secondaryCta": {
+    "label": "Contact Support",
+    "href": "https://trackier.com/contact-us/"
+  },
+  "assurances": [
+    "Guided onboarding with dedicated Customer Success",
+    "ISO 27001:2013 & GDPR compliant infrastructure",
+    "700+ ready integrations & Trackier MCP included"
+  ]
+}

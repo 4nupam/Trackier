@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "id": "platform",
+      "label": "Platform",
+      "href": "#platform"
+    },
+    {
+      "id": "solutions",
+      "label": "Solutions",
+      "href": "#workflow"
+    },
+    {
+      "id": "industries",
+      "label": "Industries",
+      "href": "#industries"
+    },
+    {
+      "id": "why-trackier",
+      "label": "Why Trackier",
+      "href": "#why-trackier"
+    },
+    {
+      "id": "resources",
+      "label": "Resources",
+      "href": "#ai-integration"
+    }
+  ],
+  "secondaryAction": {
+    "label": "Contact Sales",
+    "href": "https://trackier.com/contact-us/"
+  },
+  "primaryCta": {
+    "label": "Book a Demo",
+    "href": "#demo"
+  }
+}
